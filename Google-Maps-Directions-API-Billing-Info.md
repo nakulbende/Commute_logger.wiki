@@ -5,8 +5,10 @@ As of September 2021, Google provides $200/ month in Google Maps Platform credit
 
 ![API Pricing as of Sept 2021](https://github.com/nakulbende/Commute_logger/blob/main/pricing.png)
 
+## Calculating usage from logger script 
 The script is logging data every 5 minutes, for 3 hours in morning and 3 hours in afternoon. It makes 2 calls each time it runs (one for direct, and one for alternate path commute). Since both of these calls are asking for traffic info, and are less than 10 waypoints, they cost $0.02 for each instance. (60/5)*2*6 = 144 calls/ day to SKU: Directions Advanced. This constitutes about 50% of your free quota. If you change the frequency/ number of calls/ number of waypoints (>10), please be careful. 
 
+## Monitoring your usage
 Please keep an eye on your usage by vising the [directions quota page](https://console.cloud.google.com/google/maps-apis/quotas) or [billing page](https://console.cloud.google.com/billing/) for your account 
 
 ![Quota](https://github.com/nakulbende/Commute_logger/blob/main/quota.png)
