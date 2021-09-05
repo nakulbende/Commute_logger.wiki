@@ -12,11 +12,15 @@
 
 ### Linux - cron
 
-[Check](https://crontab.guru/)
+Use `crontab -e` to edit cron. You can check your schedule [here](https://crontab.guru/); we want this script to run every 5 minutes from 7-10: `*/5 7-10 * * *` will do the job
+
+Syntax: 
+`*/5 7-10 * * * [path to python binary] [path to commute_logger script]`
+
+For example, adding these lines to cron runs this script from 7-10 AM and 3-6 PM every day with a frequency of 5 minutes
 
 ```
-*/5 7-10 * * *  /usr/bin/python3 /home/pi/commute_logger/commute_logger.py
-*/5 15-18 * * * /usr/bin/python3 /home/pi/commute_logger/commute_logger.py
+*/5 7-10, 15-18 * * *  /usr/bin/python3 /home/pi/commute_logger/commute_logger.py
 ```
 ### Windows [ToDo]
 ### macOS [ToDo, but cron should work?]
