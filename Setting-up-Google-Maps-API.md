@@ -1,6 +1,6 @@
 Google Maps API is a powerful tool that uses HTTP based requests to get json/ xml formatted data on directions between two locations. 
 
-# Setting up the API and obtaining right credentials
+# Setting up the project, API
 1. Follow instructions on [setting up a project on google cloud console] (https://developers.google.com/maps/documentation/directions/cloud-setup) 
 
 ![Step 1](https://github.com/nakulbende/Commute_logger/blob/main/1.png)
@@ -21,12 +21,14 @@ Google Maps API is a powerful tool that uses HTTP based requests to get json/ xm
 
 ![Step 5](https://github.com/nakulbende/Commute_logger/blob/main//5.png)
 
-6. Upon enabling the directions API, you will be taken to the API homepage. Click on credentials > choose API key
+## Obtaining credentials
 
-![Step 6](https://github.com/nakulbende/Commute_logger/blob/main/credentials.png)
+1. Upon enabling the directions API, you will be taken to the API homepage. Click on credentials > choose API key
 
-7. Final step - a unique alphanumeric key will be created for you as credential of this API, for this project. Copy the key, and use it in the code
+![Step 1](https://github.com/nakulbende/Commute_logger/blob/main/credentials.png)
 
-![Step 7](https://github.com/nakulbende/Commute_logger/blob/main/api_key.png)
+2. Final step - a unique alphanumeric key will be created for you as credential of this API, for this project. Copy the key, and use it in the code
+
+![Step 2](https://github.com/nakulbende/Commute_logger/blob/main/api_key.png)
 
 `gmaps = googlemaps.Client(key='YOUR API KEY GOES HERE')`
