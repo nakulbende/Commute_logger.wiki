@@ -1,6 +1,6 @@
 Google Maps API is a powerful tool that uses HTTP based requests to get json/ xml formatted data on directions between two locations. 
 
-# Setting up the project, API
+## Setting up the project, API
 1. Follow instructions on [setting up a project on google cloud console] (https://developers.google.com/maps/documentation/directions/cloud-setup) 
 
 ![Step 1](https://github.com/nakulbende/Commute_logger/blob/main/1.png)
