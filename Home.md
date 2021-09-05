@@ -29,10 +29,16 @@
 
 ### Heatmap
 
+[analyze_commute_heatmap.py](https://github.com/nakulbende/Commute_logger/blob/main/analysis/analyze_commute_heatmap.py) outputs a heatmap with colorbar representing commute time. Change the script to show carpool times in addition to these. 
+![heatmap](https://github.com/nakulbende/Commute_logger/blob/main/analysis/simple_heatmap.png)
+
 ### Scatter
+[analyze_commute_scatter.py](https://github.com/nakulbende/Commute_logger/blob/main/analysis/analyze_commute_scatter.py) outputs simple scatter plots with colors depicting commute day, and size depicting commute time. 
+![scatter](https://github.com/nakulbende/Commute_logger/blob/main/analysis/simple_scatter.png)
 
 ### Normal distribution/ ridgeline plots
+ToDo
 
 ### Scatter + moving average
-
+ToDo
 
