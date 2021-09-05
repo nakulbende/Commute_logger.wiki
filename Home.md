@@ -11,6 +11,13 @@
 # Scheduling
 
 ### Linux - cron
+
+[Check](https://crontab.guru/)
+
+```
+*/5 7-10 * * *  /usr/bin/python3 /home/pi/commute_logger/commute_logger.py
+*/5 15-18 * * * /usr/bin/python3 /home/pi/commute_logger/commute_logger.py
+```
 ### Windows [ToDo]
 ### macOS [ToDo, but cron should work?]
 
