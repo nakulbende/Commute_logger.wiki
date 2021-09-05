@@ -37,7 +37,9 @@
 ![scatter](https://github.com/nakulbende/Commute_logger/blob/main/analysis/simple_scatter.png)
 
 ### Normal distribution/ ridgeline plots
-ToDo
+Ridgeline plots show a normal distribution along a staggered axes. Really nice to find multimodal distributions if any exist. Running [analyze_commute_ridgeline.py](https://github.com/nakulbende/Commute_logger/blob/main/analysis/analyze_commute_ridgeline.py) gives this:
+
+![ridgeline](https://github.com/nakulbende/Commute_logger/blob/main/analysis/analysis_ridgeline.png)
 
 ### Scatter + moving average
 ToDo
