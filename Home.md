@@ -1,20 +1,24 @@
-## Setting up the script
+# Setting up the script
 
-### Common inputs
+## Common inputs
 
-### Coordinates for home and work
+## Coordinates for home and work
 
-### Carpool/ taking a non-default path on google maps
+## Carpool/ taking a non-default path on google maps
 
-#### Stop vs. landmark
+### Stop vs. landmark
 
-## Scheduling
+# Scheduling
 
 ### Linux - cron
 ### Windows [ToDo]
 ### macOS [ToDo, but cron should work?]
 
-## Data analysis
+# Data analysis
+
+## Logs, slicing dataframes
+
+## Plotting
 
 ### Heatmap
 
