@@ -25,12 +25,24 @@ evening_stop_time = [18, 0]
 ### [Address/ Coordinates for home and work](https://github.com/nakulbende/Commute_logger/blob/main/commute_logger.py#L25-L26)
 Coordinates are the most straightforward, but stress address and place Ids can also be used. Read [API documentation](https://developers.google.com/maps/documentation/directions/get-directions#required-parameters) for further details. To obtain coordinates, it is easiest to search place in googlemaps, and clicking on the rightclick menu that shows coordinates. 
 
-![Coordinates_example](asasa)
+![Coordinates_example](https://github.com/nakulbende/Commute_logger/blob/main/Google%20API%20Setup/coordinates.png)
+
+Copy these to `home = "37.5451490349166, -122.29201327605286"` as an example. 
 
 ### [Carpool/ taking a non-default path on google maps](https://github.com/nakulbende/Commute_logger/blob/main/commute_logger.py#L29-L38)
-If you carpool/ take different directions than what google thinks best/ shortest path is, you will have to make a custom path by using [waypoints](https://developers.google.com/maps/documentation/directions/get-directions#optional-parameters). 
+If you carpool/ take different directions than what google thinks best/ shortest path is, you will have to make a custom path by using [waypoints](https://developers.google.com/maps/documentation/directions/get-directions#optional-parameters). You can just route plan on google maps by adding stops, and copy all the coordinates. 
 
-![Coordinates_waypoints](sdgfs)
+![Coordinates_waypoints](https://github.com/nakulbende/Commute_logger/blob/main/Google%20API%20Setup/coordinates_waypoint.png)
+
+Input these waypoints using the following format. You can put as many waypoints as you want (pricing goes higher if you use more than 25)
+
+```
+carpool_evening = [
+                   "37.42076074758881, -122.16331910576885", ## Waypoint 1
+                   "37.44611430194244, -122.25155305123091", ## Waypoint 2 
+                   "37.581460229385755, -122.39025544020627" ## Waypoint 3 
+                   ]
+```
 
 The script automatically appends each coordinate with `'via:` which allows us to influence path without making these points as actual stops Note that this is necessary since live traffic data is not available if using stop waypoints. 
 
