@@ -64,7 +64,8 @@ Use `crontab -e` to edit cron. You can check your schedule [here](https://cronta
 */5 7-10, 15-18 * * *  /usr/bin/python3 /home/pi/commute_logger/commute_logger.py
 ```
 ### Windows [ToDo]
-### macOS [ToDo, but cron should work?]
+### macOS
+[Crontab works](https://medium.com/macoclock/automate-running-a-script-using-crontab-on-macos-88a378e0aeac)
 
 # Data analysis
 
