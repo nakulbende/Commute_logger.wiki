@@ -25,16 +25,14 @@ evening_stop_time = [18, 0]
 ### [Address/ Coordinates for home and work](https://github.com/nakulbende/Commute_logger/blob/main/commute_logger.py#L25-L26)
 Coordinates are the most straightforward, but stress address and place Ids can also be used. Read [API documentation](https://developers.google.com/maps/documentation/directions/get-directions#required-parameters) for further details. To obtain coordinates, it is easiest to search place in googlemaps, and clicking on the rightclick menu that shows coordinates. 
 
-<img src="https://github.com/nakulbende/Commute_logger/blob/main/Google%20API%20Setup/coordinates.pngo" width="200">
-
-![Coordinates_example](https://github.com/nakulbende/Commute_logger/blob/main/Google%20API%20Setup/coordinates.png)
+<img src="https://github.com/nakulbende/Commute_logger/blob/main/Google%20API%20Setup/coordinates.png" width="500">
 
 Copy these to `home = "37.5451490349166, -122.29201327605286"` as an example. 
 
 ### [Carpool/ taking a non-default path on google maps](https://github.com/nakulbende/Commute_logger/blob/main/commute_logger.py#L29-L38)
 If you carpool/ take different directions than what google thinks best/ shortest path is, you will have to make a custom path by using [waypoints](https://developers.google.com/maps/documentation/directions/get-directions#optional-parameters). You can just route plan on google maps by adding stops, and copy all the coordinates. 
 
-![Coordinates_waypoints](https://github.com/nakulbende/Commute_logger/blob/main/Google%20API%20Setup/coordinates_waypoint.png)
+<img src="https://github.com/nakulbende/Commute_logger/blob/main/Google%20API%20Setup/coordinates_waypoint.png" width="750">
 
 Input these waypoints using the following format. You can put as many waypoints as you want (pricing goes higher if you use more than 25)
 
@@ -83,16 +81,17 @@ The following columns on each row of data are used to slice commute data in diff
 ### Heatmap
 
 [analyze_commute_heatmap.py](https://github.com/nakulbende/Commute_logger/blob/main/analysis/analyze_commute_heatmap.py) outputs a heatmap with colorbar representing commute time. Change the script to show carpool times in addition to these. 
-![heatmap](https://github.com/nakulbende/Commute_logger/blob/main/analysis/simple_heatmap.png)
+<img src="https://github.com/nakulbende/Commute_logger/blob/main/analysis/simple_heatmap.png" width="750">
 
 ### Scatter
 [analyze_commute_scatter.py](https://github.com/nakulbende/Commute_logger/blob/main/analysis/analyze_commute_scatter.py) outputs simple scatter plots with colors depicting commute day, and size depicting commute time. 
-![scatter](https://github.com/nakulbende/Commute_logger/blob/main/analysis/simple_scatter.png)
+<img src="https://github.com/nakulbende/Commute_logger/blob/main/analysis/simple_scatter.png" width="750">
 
 ### Normal distribution/ ridgeline plots
 Ridgeline plots show a normal distribution along a staggered axes. Really nice to find multimodal distributions if any exist. Running [analyze_commute_ridgeline.py](https://github.com/nakulbende/Commute_logger/blob/main/analysis/analyze_commute_ridgeline.py) gives this:
 
-![ridgeline](https://github.com/nakulbende/Commute_logger/blob/main/analysis/analysis_ridgeline.png)
+<img src="https://github.com/nakulbende/Commute_logger/blob/main/analysis/analysis_ridgeline.png" width="750">
+
 
 ### Scatter + moving average
 ToDo
