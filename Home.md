@@ -25,6 +25,8 @@ evening_stop_time = [18, 0]
 ### [Address/ Coordinates for home and work](https://github.com/nakulbende/Commute_logger/blob/main/commute_logger.py#L25-L26)
 Coordinates are the most straightforward, but stress address and place Ids can also be used. Read [API documentation](https://developers.google.com/maps/documentation/directions/get-directions#required-parameters) for further details. To obtain coordinates, it is easiest to search place in googlemaps, and clicking on the rightclick menu that shows coordinates. 
 
+<img src="https://github.com/nakulbende/Commute_logger/blob/main/Google%20API%20Setup/coordinates.pngo" width="200">
+
 ![Coordinates_example](https://github.com/nakulbende/Commute_logger/blob/main/Google%20API%20Setup/coordinates.png)
 
 Copy these to `home = "37.5451490349166, -122.29201327605286"` as an example. 
